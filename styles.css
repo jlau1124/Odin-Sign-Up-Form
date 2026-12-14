@@ -1,7 +1,31 @@
-body{
+@font-face{
+    font-family: "Norse";
+    src: url("fonts/Norse.otf") format("opentype");
+
+}
+
+@font-face {
+    font-family: "Norse";
+    font-weight: bold;
+    src: url("fonts/Norsebold.otf") format("opentype");
+}
+
+body {
     padding: 0;
     margin: 0;
     background-color: black;
 }
 
+main {
+    display: flex;
+    flex-direction: row;
+}
 
+
+
+.odin-text{
+    color: white;
+    font-family: Norse;
+    font-weight: 800;
+    font-size: 60px;
+}
