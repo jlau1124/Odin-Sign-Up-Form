@@ -22,10 +22,20 @@ main {
 }
 
 
-
 .odin-text{
     color: white;
     font-family: Norse;
     font-weight: 800;
     font-size: 60px;
+}
+
+.left-side{
+    position: relative;
+    /* outline: 2px solid blue; */
+}
+
+.top-container{
+    background-color: rgb(0 0 0 / 0.5);
+    position: absolute;
+    /* outline: 2px solid red; */
 }
