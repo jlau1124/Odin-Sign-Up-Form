@@ -23,10 +23,10 @@ main {
     min-height: 100vh;
 }
 
-
+/* left side of web page */
 .left-side{
     position: relative;
-    /* flex: 1 uncomment this once you do RHS and for RHS do flex: 2*/
+    flex: 1;
 }
 
 #background-image {
@@ -65,4 +65,32 @@ main {
 
 .photo-cred a{
     color: white;
+}
+
+/* right side of web page */
+
+.form-side{
+    background-color: white;
+    flex: 2;
+}
+
+.form-intro{
+    background-color: #f9fafb;
+    padding: 40px;
+}
+
+.intro-text-1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 550;
+    margin-left: 40px;
+    margin-top: 270px;
+    margin-right: 300px;
+}
+
+.intro-text-2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 550;
+    margin-left: 40px;
 }
