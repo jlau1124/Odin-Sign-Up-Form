@@ -75,7 +75,7 @@ main {
 }
 
 .form-intro{
-    background-color: #f9fafb;
+    background-color: #f8f9fa;
     padding: 40px;
 }
 
@@ -88,9 +88,68 @@ main {
     margin-right: 300px;
 }
 
-.intro-text-2{
+.intro-text-2 {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-size: 2.5rem;
     font-weight: 550;
     margin-left: 40px;
+}
+
+.field-text-1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 550;
+    margin-left: 80px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.flex-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    /* outline: 2px solid red; */
+    max-width: 670px;
+    margin-left: 80px;
+}
+
+.flex-grid > div{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    margin-bottom: -15px;
+}
+
+.last-name, .phone-number, .confirmed-password{
+    margin-left: 80px;
+}
+
+input{
+    border-radius: 6px;
+    padding: 10px;
+    margin-right: 300px;
+    width: 100%;
+    background-color: #FFFEFE;
+    font-family: inherit;
+    border: 3px solid #E5E7EB;;
+}
+
+input:user-valid {
+  border-color: green;
+}
+
+input:user-invalid {
+  border-color: red;
+}
+
+input:focus {
+    border: 0.3rem outset blue;
+    box-shadow: 7px 7px rgba(59, 130, 246, 0.25);
+}
+
+label{
+    letter-spacing: 0.07em;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin-bottom: 5px;
+    font-weight: 400;
 }
